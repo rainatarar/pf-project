@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <style>
+      * {
+        margin: 0px;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      .container {
+        background-size: cover;
+        height: 650px;
+        background-image: url(./head\ \ phone.jpg);
+        background-attachment: fixed;
+      }
+
+      .btn0 button {
+        border-radius: 31px;
+        width: 134px;
+        height: 35px;
+        border: none;
+        margin: 19px;
+      }
+
+      .h1 {
+        font-size: 53px;
+        font-weight: bold;
+        display: inline block;
+        font-family: "Poppins", sans-serif;
+      }
+      .heading {
+        width: 85%;
+        margin: auto;
+        align-content: center;
+        height: 100vh;
+      }
+
+      .para1 {
+        width: 98%;
+        height: 50vh;
+        align-content: center;
+        margin: auto;
+      }
+
+      .para1 h2 {
+        margin-left: 26px;
+        font-size: 27px;
+        padding: 50px;
+      }
+      .para1 p {
+        margin-left: 99px;
+        font-size: 18px;
+        text-align: left;
+      }
+
+      .help {
+        width: 100%;
+        height: 125px;
+        text-align: center;
+        background-color: #fac769;
+
+        padding-top: 47px;
+        font-size: 21px;
+        color: white;
+      }
+
+      .top {
+        line-height: 4.25;
+        width: 85%;
+        font-size: 30px;
+        margin: auto;
+      }
+
+      .gallery {
+        width: 85%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin: auto;
+      }
+      .card-1 {
+        width: 33%;
+      }
+
+      .cardimg-1 {
+        display: flex;
+        flex-direction: column;
+        height: 14px;
+      }
+
+      .btn {
+        border: none;
+        padding: 10px 20px;
+        background-color: #fac769;
+        border-radius: 20px;
+        margin: 10px;
+      }
+
+      .heading-1 {
+        position: relative;
+        top: 134px;
+        background-color: #fac769;
+      }
+      .hed-1 {
+        margin: 10px;
+        color: black;
+      }
+      .para-1 {
+        margin: 10px;
+      }
+
+      .card-2 {
+        width: 31%;
+      }
+
+      .cardimg-2 {
+        display: flex;
+        flex-direction: column;
+        height: 14px;
+      }
+
+      .btn2 {
+        border: none;
+        padding: 10px 20px;
+        background-color: #fac769;
+        border-radius: 20px;
+        margin: 10px;
+      }
+
+      .heading-2 {
+        position: relative;
+        top: 134px;
+        background-color: #fac769;
+      }
+      .head-2 {
+        margin: 10px;
+        color: black;
+      }
+      .para-2 {
+        margin: 10px;
+      }
+
+      .card-3 {
+        width: 31%;
+      }
+
+      .cardimg-3 {
+        display: flex;
+        flex-direction: column;
+        height: 14px;
+      }
+
+      .btn3 {
+        border: none;
+        padding: 10px 20px;
+        background-color: #fac769;
+        border-radius: 20px;
+        margin: 10px;
+      }
+      .heading-3 {
+        position: relative;
+        top: 134px;
+        background-color: #fac769;
+      }
+      .head-3 {
+        margin: 10px;
+        color: black;
+      }
+      .para-3 {
+        margin: 10px;
+      }
+
+      .meet {
+        font-family: "Poppins", sans-serif;
+        font-size: 2rem;
+        font-style: normal;
+        margin-left: 105px;
+        height: 40vh;
+        width: 85%;
+        line-height: 10;
+        text-align: left;
+      }
+
+      .gallery2 {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        margin-right: 220px;
+        align-content: space-around;
+        row-gap: 14px;
+      }
+
+      .hp1 {
+        height: 185px;
+        width: 239px;
+        background-image: url(./hp1.jpg);
+        background-size: cover;
+        position: relative;
+        left: 128px;
+      }
+      .hp2 {
+        height: 185px;
+        width: 239px;
+        background-image: url(./hp2.jpg);
+        background-size: cover;
+        position: relative;
+        left: 128px;
+      }
+      .hp3 {
+        height: 185px;
+        width: 239px;
+        background-image: url(./hp3.jpg);
+        background-size: cover;
+        position: relative;
+        left: 128px;
+      }
+
+      .hp4 {
+        height: 185px;
+        width: 239px;
+        background-image: url(./hp4.jpg);
+        background-size: cover;
+        position: relative;
+        left: 128px;
+      }
+      .hp5 {
+        height: 185px;
+        width: 239px;
+        background-image: url(./hp5.jpg);
+        background-size: cover;
+        position: relative;
+        left: 128px;
+      }
+      .hp6 {
+        height: 185px;
+        width: 239px;
+        background-image: url(./hp6.jpg);
+        background-size: cover;
+        position: relative;
+        left: 128px;
+      }
+      .hp7 {
+        height: 185px;
+        width: 239px;
+        background-image: url(./hp7.jpg);
+        background-size: cover;
+        position: relative;
+        left: 128px;
+      }
+      .hp8 {
+        height: 185px;
+        width: 239px;
+        background-image: url(./hp8.jpg);
+        background-size: cover;
+        position: relative;
+        left: 128px;
+      }
+
+      .heading-display {
+        background-color: #fac769;
+        height: 122px;
+        margin-top: 63px;
+      }
+
+      .displays1 h3 {
+        font-size: 15px;
+        font-weight: 500;
+        color: white;
+        margin-left: 254px;
+        display: inline;
+        position: relative;
+        top: 20px;
+      }
+
+      .display2 h2 {
+        color: white;
+        margin-left: 253px;
+        position: relative;
+        top: 38px;
+      }
+
+      .display-btn {
+        border: none;
+        background-color: white;
+        position: relative;
+        display: block;
+        float: right;
+        margin-right: 210px;
+        padding: 10px 16px;
+        top: -2px;
+        border-radius: 20px;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .index {
+        margin-top: 40px;
+      }
+
+      .index-block {
+        display: flex;
+        justify-content: space-between;
+        position: relative;
+        width: 85%;
+        font-size: 18px;
+        margin: auto;
+      }
+
+      .still {
+        text-align: center;
+        color: #767676;
+        margin-bottom: 20px;
+      }
+
+      .visit {
+        text-align: center;
+        margin-bottom: 10px;
+
+        color: black;
+      }
+
+      .ending {
+        margin-top: 25px;
+        display: flex;
+        justify-content: space-around;
+        width: 100%;
+      }
+
+      .Policy {
+        text-align: center;
+        position: relative;
+        top: 72px;
+        color: #767676;
+        left: 66px;
+      }
+
+      .ending-icons {
+        position: relative;
+        top: 72px;
+      }
+
+      .end-btn {
+        padding: 5px 9px;
+        background-color: #fac769;
+        border: none;
+        border-radius: 23px;
+        height: 37px;
+        width: 41px;
+      }
+
+      .end-btn2 {
+        padding: 5px 9px;
+        background-color: #fac769;
+        border: none;
+        border-radius: 23px;
+        height: 37px;
+        width: 41px;
+      }
+
+      .end-btn3 {
+        padding: 5px 9px;
+        background-color: #fac769;
+        border: none;
+        border-radius: 23px;
+        height: 37px;
+        width: 41px;
+      }
+
+      .end-btn4 {
+        padding: 5px 9px;
+        background-color: #fac769;
+        border: none;
+        border-radius: 23px;
+        height: 37px;
+        width: 41px;
+      }
+
+      .end-btn5 {
+        padding: 5px 9px;
+        background-color: #fac769;
+        border: none;
+        border-radius: 23px;
+        height: 37px;
+        width: 41px;
+      }
+
+      .ending-point img {
+        height: 50px;
+        width: 70px;
+        position: relative;
+        top: 61px;
+      }
+      .meet h2 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+        font-size: 30px;
+        position: relative;
+        left: 147px;
+      }
+      button:hover {
+        background-color: #d5d7d1e2;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="heading">
+        THINKING OF BUYING A HEADPHONE?
+
+        <div class="h1">
+          Welcome to our <br />
+          Headphones Shop
+        </div>
+
+        <div class="btn0">
+          <button>Shopping now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="para1">
+      <div><h2>Find a quality and right headphones not easy</h2></div>
+
+      <div>
+        <p>
+          <b> Lorem ipsum dolor </b>sit amet, consectetur adipisicing elit.
+          Asperiores porro ad earum est voluptates consequatur quam. Qui id illo
+          nisi dolores quidem maxime, ab, nobis consectetur, dolore placeat
+          similique! Animi.A nesciunt, eius dolores magnam facere consectetur
+          totam cupiditate, rem et quam commodi fugit rerum magni debitis sit
+          quasi deleniti. Atque vel consectetur, mollitia repellendus voluptas
+          corrupti odio accusantium architecto! <a href="#">Learn more...</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="help">
+      <h2>We will help you to choose the best headphones!</h2>
+    </div>
+
+    <div class="top">Hottest headphones of the month</div>
+    <div class="gallery">
+      <div class="card-1">
+        <div class="cardimg-1"><img src="./headphones 1.jpg" alt="" /></div>
+        <div><button class="btn">Headphones</button></div>
+        <div class="heading-1">
+          <div><h3 class="hed-1">heading</h3></div>
+          <p class="para-1">
+            Lorem ipsum dolor sit amet,<br />
+            consectetur adipisicing elit.
+          </p>
+        </div>
+      </div>
+
+      <div class="card-2">
+        <div class="cardimg-2"><img src="./head ph 2.jpg" alt="" /></div>
+        <div><button class="btn2">Headphones</button></div>
+        <div class="heading-2">
+          <h3 class="head-2">heading</h3>
+          <p class="para-2">
+            Lorem ipsum dolor sit amet,<br />
+            consectetur adipisicing elit.
+          </p>
+        </div>
+      </div>
+
+      <div class="card-3">
+        <div class="cardimg-3"><img src="./head ph3.jpg" alt="" /></div>
+        <div><button class="btn3">Headphones</button></div>
+        <div class="heading-3">
+          <h3 class="head-3">heading</h3>
+          <p class="para-3">
+            Lorem ipsum dolor sit amet,<br />
+            consectetur adipisicing elit.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="meet">Meet Our New Headphones🔥</div>
+
+    <div class="gallery2">
+      <div class="hp1"></div>
+      <div class="hp2"></div>
+      <div class="hp3"></div>
+      <div class="hp4"></div>
+      <div class="hp5"></div>
+      <div class="hp6"></div>
+      <div class="hp7"></div>
+      <div class="hp8"></div>
+    </div>
+
+    <div class="heading-display">
+      <div class="displays1">
+        <h3>HURRY UP! THE OFFER IS LIMITED</h3>
+      </div>
+      <div class="display2">
+        <h2>Like it? Pre-order and get a discount</h2>
+      </div>
+      <div>
+        <button class="display-btn">Learn More</button>
+      </div>
+    </div>
+    <div class="index">
+      <div>
+        <h2
+          style="
+            font-size: 30px;
+            color: black;
+            font-family: sans-serif;
+            font-weight: 500;
+            margin: auto;
+            width: 56%;
+            align-content: center;
+            height: 20vh;
+          "
+        >
+          Why do you have to buy headphones only for us?
+        </h2>
+      </div>
+      <div class="index-block">
+        <div>
+          <h1 style="color: #fac769; font-size: 63px">01.</h1>
+          <h4 style="position: absolute; top: 30px; font-weight: 500">
+            HIGH QUALITY
+          </h4>
+          <p style="color: #767676">
+            Lorem ipsum dolor sit amet,<br />
+            consectetur adipisicing elit. <br />
+            <a href="#" style="color: #fac769; text-decoration: none"
+              >Learn More...</a
+            >
+          </p>
+        </div>
+        <div>
+          <h1 style="color: #fac769; font-size: 63px">02.</h1>
+          <h4 style="position: absolute; top: 30px; font-weight: 500">
+            ORIGINAL DEVICES
+          </h4>
+          <p style="color: #767676">
+            Lorem ipsum dolor sit amet,<br />
+            consectetur adipisicing elit. <br />
+            <a href="#" style="color: #fac769; text-decoration: none"
+              >Learn More...</a
+            >
+          </p>
+        </div>
+        <div>
+          <h1 style="color: #fac769; font-size: 63px">03.</h1>
+          <h4 style="position: absolute; top: 30px; font-weight: 500">
+            YEAR WARRANTY
+          </h4>
+          <p style="color: #767676">
+            Lorem ipsum dolor sit amet,<br />
+            consectetur adipisicing elit. <br />
+            <a href="#" style="color: #fac769; text-decoration: none"
+              >Learn More...</a
+            >
+          </p>
+        </div>
+        <div>
+          <h1 style="color: #fac769; font-size: 63px">04.</h1>
+          <h4 style="position: absolute; top: 30px; font-weight: 500">
+            WEEK TO CHECK
+          </h4>
+          <p style="color: #767676">
+            Lorem ipsum dolor sit amet,<br />
+            consectetur adipisicing elit. <br />
+            <a href="#" style="color: #fac769; text-decoration: none"
+              >Learn More...</a
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="still">
+      <h4 style="margin-top: 55px">STILL NOT CONVINCED</h4>
+    </div>
+    <div class="visit">
+      <h2>VISIT US AND SEE YOURSELF!</h2>
+    </div>
+    <div>
+      <div
+        style="
+          max-width: 100%;
+          list-style: none;
+          transition: none;
+          overflow: hidden;
+          width: 100%;
+          height: 500px;
+        "
+      >
+        <div
+          id="gmap-canvas"
+          style="
+            height: 100%;
+            width: 100%;
+            max-width: 100%;
+            margin-bottom: 20px;
+          "
+        >
+          <iframe
+            style="height: 100%; width: 100%; border: 0"
+            frameborder="0"
+            src="https://www.google.com/maps/embed/v1/place?q=gujranwala&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"
+          ></iframe>
+        </div>
+        <a
+          class="the-googlemap-enabler"
+          href="https://www.bootstrapskins.com/themes"
+          id="authorize-maps-data"
+          >premium bootstrap themes</a
+        >
+        <style>
+          #gmap-canvas img.text-marker {
+            max-width: none !important;
+            background: none !important;
+          }
+
+          img {
+            max-width: none;
+          }
+        </style>
+      </div>
+    </div>
+    <div class="ending">
+      <div class="ending-point">
+        <img src="./hp1.jpg" alt="" />
+      </div>
+      <div class="Policy">
+        © 2018 All Rights Reserved Terms of Use and <br />
+        Privacy Policy
+      </div>
+      <div class="ending-icons">
+        <button class="end-btn" style="width: 37px; height: 37px">
+          <i class="fa fa-facebook" style="color: white"></i>
+        </button>
+        <button class="end-btn2" style="width: 37px; height: 37px">
+          <i class="fa fa-twitter" style="color: white"></i>
+        </button>
+        <button class="end-btn3" style="width: 37px; height: 37px">
+          <i class="fa fa-linkedin" style="color: white"></i>
+        </button>
+        <button class="end-btn4" style="width: 37px; height: 37px">
+          <i class="fa fa-youtube-play" style="color: white"></i>
+        </button>
+        <button class="end-btn5" style="width: 37px; height: 37px">
+          <i class="fa fa-rss" style="color: white"></i>
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
